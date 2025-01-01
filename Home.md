@@ -4,7 +4,7 @@ This wiki serves as a comprehensive guide to ChaiNNer, a visual programming lang
 
 ## Table of Contents
 
-1. [Getting Started](01--Contributing.md)
+1. [[01--Contributing]]
 2. [Data Representation](02--data-representation.md)
 3. [Frequently Asked Questions (FAQ)](03--faq.md)
 4. [Contributing](04--contributing.md)
