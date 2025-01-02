@@ -1,20 +1,20 @@
 # Welcome to the ChaiNNer Wiki!
 
-This wiki serves as a comprehensive guide to ChaiNNer, a visual programming language and development environment for chaining tasks together. Below are the key sections of the documentation:
+This wiki serves as a comprehensive guide to ChaiNNer, a visual programming language and development environment for chaining image processing tasks together. Below are the key sections of the documentation:
 
 ## Table of Contents
 
 1. [[01--Contributing]]
-2. [Data Representation](02--data-representation.md)
-3. [Frequently Asked Questions (FAQ)](03--faq.md)
-4. [Contributing](04--contributing.md)
-5. [Troubleshooting](05--troubleshooting.md)
-6. [Nodes](06--nodes.md)
-7. [Navi](07--navi.md)
+2. [[02--Data-Representation]]
+6. [[03--Nodes]]
+7. [[04--Navi]]
+3. [[05--CLI]]
+4. [[06--Troobleshooting]]
+5. [[07--FAQ]]
 
 ## Additional Resources
 
-For more information, check out the individual sections linked above. If you have any questions or need further assistance, feel free to reach out to the community or open an issue on the GitHub repository.
+For more information, check out the individual sections linked above. If you have any questions or need further assistance, feel free to reach out to the community in [discord](https://discord.gg/pzvAKPKyHM) or [open an issue](https://github.com/chaiNNer-org/chaiNNer/issues) on the GitHub repository.
 
 ---
 
